@@ -1,0 +1,399 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		529218DC2FE6485D006D9B49 /* flag_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218C72FE6485C006D9B49 /* flag_pressed.png */; };
+		529218DD2FE6485D006D9B49 /* mine_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218C82FE6485C006D9B49 /* mine_1.png */; };
+		529218DE2FE6485D006D9B49 /* smiley_rip.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218C92FE6485C006D9B49 /* smiley_rip.png */; };
+		529218DF2FE6485D006D9B49 /* score_0.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CA2FE6485C006D9B49 /* score_0.png */; };
+		529218E02FE6485D006D9B49 /* score_3.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CB2FE6485C006D9B49 /* score_3.png */; };
+		529218E12FE6485D006D9B49 /* score_1.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CC2FE6485C006D9B49 /* score_1.png */; };
+		529218E22FE6485D006D9B49 /* score_8.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CD2FE6485C006D9B49 /* score_8.png */; };
+		529218E32FE6485D006D9B49 /* smiley_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CE2FE6485C006D9B49 /* smiley_pressed.png */; };
+		529218E42FE6485D006D9B49 /* score_7.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218CF2FE6485C006D9B49 /* score_7.png */; };
+		529218E52FE6485D006D9B49 /* flag.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D02FE6485C006D9B49 /* flag.png */; };
+		529218E62FE6485D006D9B49 /* mine_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D12FE6485C006D9B49 /* mine_2.png */; };
+		529218E72FE6485D006D9B49 /* mine_unmarked.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D22FE6485C006D9B49 /* mine_unmarked.png */; };
+		529218E82FE6485D006D9B49 /* score_5.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D32FE6485C006D9B49 /* score_5.png */; };
+		529218E92FE6485D006D9B49 /* smiley_cool.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D42FE6485C006D9B49 /* smiley_cool.png */; };
+		529218EA2FE6485D006D9B49 /* bomb.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D52FE6485C006D9B49 /* bomb.png */; };
+		529218EB2FE6485D006D9B49 /* score_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D62FE6485D006D9B49 /* score_2.png */; };
+		529218EC2FE6485D006D9B49 /* smiley.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D72FE6485D006D9B49 /* smiley.png */; };
+		529218ED2FE6485D006D9B49 /* score_9.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D82FE6485D006D9B49 /* score_9.png */; };
+		529218EE2FE6485D006D9B49 /* mine_pressed.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218D92FE6485D006D9B49 /* mine_pressed.png */; };
+		529218EF2FE6485D006D9B49 /* score_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218DA2FE6485D006D9B49 /* score_4.png */; };
+		529218F02FE6485D006D9B49 /* score_6.png in Resources */ = {isa = PBXBuildFile; fileRef = 529218DB2FE6485D006D9B49 /* score_6.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		529218982FE644C6006D9B49 /* MineBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MineBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		529218C72FE6485C006D9B49 /* flag_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = flag_pressed.png; path = Assets/flag_pressed.png; sourceTree = "<group>"; };
+		529218C82FE6485C006D9B49 /* mine_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = mine_1.png; path = Assets/mine_1.png; sourceTree = "<group>"; };
+		529218C92FE6485C006D9B49 /* smiley_rip.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = smiley_rip.png; path = Assets/smiley_rip.png; sourceTree = "<group>"; };
+		529218CA2FE6485C006D9B49 /* score_0.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_0.png; path = Assets/score_0.png; sourceTree = "<group>"; };
+		529218CB2FE6485C006D9B49 /* score_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_3.png; path = Assets/score_3.png; sourceTree = "<group>"; };
+		529218CC2FE6485C006D9B49 /* score_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_1.png; path = Assets/score_1.png; sourceTree = "<group>"; };
+		529218CD2FE6485C006D9B49 /* score_8.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_8.png; path = Assets/score_8.png; sourceTree = "<group>"; };
+		529218CE2FE6485C006D9B49 /* smiley_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = smiley_pressed.png; path = Assets/smiley_pressed.png; sourceTree = "<group>"; };
+		529218CF2FE6485C006D9B49 /* score_7.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_7.png; path = Assets/score_7.png; sourceTree = "<group>"; };
+		529218D02FE6485C006D9B49 /* flag.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = flag.png; path = Assets/flag.png; sourceTree = "<group>"; };
+		529218D12FE6485C006D9B49 /* mine_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = mine_2.png; path = Assets/mine_2.png; sourceTree = "<group>"; };
+		529218D22FE6485C006D9B49 /* mine_unmarked.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = mine_unmarked.png; path = Assets/mine_unmarked.png; sourceTree = "<group>"; };
+		529218D32FE6485C006D9B49 /* score_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_5.png; path = Assets/score_5.png; sourceTree = "<group>"; };
+		529218D42FE6485C006D9B49 /* smiley_cool.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = smiley_cool.png; path = Assets/smiley_cool.png; sourceTree = "<group>"; };
+		529218D52FE6485C006D9B49 /* bomb.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = bomb.png; path = Assets/bomb.png; sourceTree = "<group>"; };
+		529218D62FE6485D006D9B49 /* score_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_2.png; path = Assets/score_2.png; sourceTree = "<group>"; };
+		529218D72FE6485D006D9B49 /* smiley.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = smiley.png; path = Assets/smiley.png; sourceTree = "<group>"; };
+		529218D82FE6485D006D9B49 /* score_9.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_9.png; path = Assets/score_9.png; sourceTree = "<group>"; };
+		529218D92FE6485D006D9B49 /* mine_pressed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = mine_pressed.png; path = Assets/mine_pressed.png; sourceTree = "<group>"; };
+		529218DA2FE6485D006D9B49 /* score_4.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_4.png; path = Assets/score_4.png; sourceTree = "<group>"; };
+		529218DB2FE6485D006D9B49 /* score_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = score_6.png; path = Assets/score_6.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5292189A2FE644C6006D9B49 /* MineBar */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MineBar;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		529218952FE644C6006D9B49 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5292188F2FE644C6006D9B49 = {
+			isa = PBXGroup;
+			children = (
+				529218D52FE6485C006D9B49 /* bomb.png */,
+				529218D02FE6485C006D9B49 /* flag.png */,
+				529218C72FE6485C006D9B49 /* flag_pressed.png */,
+				529218C82FE6485C006D9B49 /* mine_1.png */,
+				529218D12FE6485C006D9B49 /* mine_2.png */,
+				529218D92FE6485D006D9B49 /* mine_pressed.png */,
+				529218D22FE6485C006D9B49 /* mine_unmarked.png */,
+				529218CA2FE6485C006D9B49 /* score_0.png */,
+				529218CC2FE6485C006D9B49 /* score_1.png */,
+				529218D62FE6485D006D9B49 /* score_2.png */,
+				529218CB2FE6485C006D9B49 /* score_3.png */,
+				529218DA2FE6485D006D9B49 /* score_4.png */,
+				529218D32FE6485C006D9B49 /* score_5.png */,
+				529218DB2FE6485D006D9B49 /* score_6.png */,
+				529218CF2FE6485C006D9B49 /* score_7.png */,
+				529218CD2FE6485C006D9B49 /* score_8.png */,
+				529218D82FE6485D006D9B49 /* score_9.png */,
+				529218D72FE6485D006D9B49 /* smiley.png */,
+				529218D42FE6485C006D9B49 /* smiley_cool.png */,
+				529218CE2FE6485C006D9B49 /* smiley_pressed.png */,
+				529218C92FE6485C006D9B49 /* smiley_rip.png */,
+				5292189A2FE644C6006D9B49 /* MineBar */,
+				529218992FE644C6006D9B49 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		529218992FE644C6006D9B49 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				529218982FE644C6006D9B49 /* MineBar.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		529218972FE644C6006D9B49 /* MineBar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 529218AB2FE644C7006D9B49 /* Build configuration list for PBXNativeTarget "MineBar" */;
+			buildPhases = (
+				529218942FE644C6006D9B49 /* Sources */,
+				529218952FE644C6006D9B49 /* Frameworks */,
+				529218962FE644C6006D9B49 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5292189A2FE644C6006D9B49 /* MineBar */,
+			);
+			name = MineBar;
+			packageProductDependencies = (
+			);
+			productName = MineBar;
+			productReference = 529218982FE644C6006D9B49 /* MineBar.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		529218902FE644C6006D9B49 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					529218972FE644C6006D9B49 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 529218932FE644C6006D9B49 /* Build configuration list for PBXProject "MineBar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5292188F2FE644C6006D9B49;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 529218992FE644C6006D9B49 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				529218972FE644C6006D9B49 /* MineBar */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		529218962FE644C6006D9B49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				529218DC2FE6485D006D9B49 /* flag_pressed.png in Resources */,
+				529218DD2FE6485D006D9B49 /* mine_1.png in Resources */,
+				529218DE2FE6485D006D9B49 /* smiley_rip.png in Resources */,
+				529218DF2FE6485D006D9B49 /* score_0.png in Resources */,
+				529218E02FE6485D006D9B49 /* score_3.png in Resources */,
+				529218E12FE6485D006D9B49 /* score_1.png in Resources */,
+				529218E22FE6485D006D9B49 /* score_8.png in Resources */,
+				529218E32FE6485D006D9B49 /* smiley_pressed.png in Resources */,
+				529218E42FE6485D006D9B49 /* score_7.png in Resources */,
+				529218E52FE6485D006D9B49 /* flag.png in Resources */,
+				529218E62FE6485D006D9B49 /* mine_2.png in Resources */,
+				529218E72FE6485D006D9B49 /* mine_unmarked.png in Resources */,
+				529218E82FE6485D006D9B49 /* score_5.png in Resources */,
+				529218E92FE6485D006D9B49 /* smiley_cool.png in Resources */,
+				529218EA2FE6485D006D9B49 /* bomb.png in Resources */,
+				529218EB2FE6485D006D9B49 /* score_2.png in Resources */,
+				529218EC2FE6485D006D9B49 /* smiley.png in Resources */,
+				529218ED2FE6485D006D9B49 /* score_9.png in Resources */,
+				529218EE2FE6485D006D9B49 /* mine_pressed.png in Resources */,
+				529218EF2FE6485D006D9B49 /* score_4.png in Resources */,
+				529218F02FE6485D006D9B49 /* score_6.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		529218942FE644C6006D9B49 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		529218A92FE644C7006D9B49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		529218AA2FE644C7006D9B49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		529218AC2FE644C7006D9B49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MineBar/MineBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = few.MineBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		529218AD2FE644C7006D9B49 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MineBar/MineBar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = few.MineBar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		529218932FE644C6006D9B49 /* Build configuration list for PBXProject "MineBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				529218A92FE644C7006D9B49 /* Debug */,
+				529218AA2FE644C7006D9B49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		529218AB2FE644C7006D9B49 /* Build configuration list for PBXNativeTarget "MineBar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				529218AC2FE644C7006D9B49 /* Debug */,
+				529218AD2FE644C7006D9B49 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 529218902FE644C6006D9B49 /* Project object */;
+}
